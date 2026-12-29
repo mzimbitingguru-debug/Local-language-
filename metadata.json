@@ -1,0 +1,6 @@
+{
+  "name": "LughaLink Kenya",
+  "description": "Mobile-first language detection and translation app focused on Kenya’s local languages, with Kiswahili and English as bridge languages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

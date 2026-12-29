@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="LughaLink Kenya">
+  <rect width="512" height="512" rx="112" fill="#146B4F"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M148 214c0-52 44-92 100-92 48 0 88 28 98 68" stroke="#FAFAF8" stroke-width="34"/>
+    <path d="M364 298c0 52-44 92-100 92-48 0-88-28-98-68" stroke="#FAFAF8" stroke-width="34"/>
+    <path d="M188 256h136" stroke="#E6B85C" stroke-width="30"/>
+    <circle cx="152" cy="256" r="22" fill="#FAFAF8"/>
+    <circle cx="360" cy="256" r="22" fill="#FAFAF8"/>
+  </g>
+</svg>
